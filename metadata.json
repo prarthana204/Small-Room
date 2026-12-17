@@ -1,0 +1,6 @@
+{
+  "name": "Small Room",
+  "description": "An elegant poetry and song portfolio app by Prarthana, featuring a vintage design, beautiful glassmorphism card layouts, interactive lyrics, guestbook, and ambient sounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
